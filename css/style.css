@@ -1,0 +1,504 @@
+/* =====================================================
+   RESET
+===================================================== */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+
+
+/* =====================================================
+   HEADER (VISUAL ORIGINAL)
+===================================================== */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0d095800;
+    padding: 20px;
+    color: white;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 200; /* maior para não se misturar com o conteúdo */
+}
+
+/* Menu Desktop */
+.menu {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Ícone do menu mobile */
+.hamburger {
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: white;
+}
+
+
+
+/* =====================================================
+   RESPONSIVIDADE DO MENU
+===================================================== */
+@media (max-width: 768px) {
+
+    /* Mostra hambúrguer */
+    .hamburger {
+        display: block;
+    }
+
+    /* Menu fechado por padrão */
+    .menu {
+        position: absolute;
+        top: 75px;
+        right: 10px;
+
+        background: rgba(9, 7, 118, 0.95);
+        backdrop-filter: blur(4px);
+
+        width: 220px;
+        flex-direction: column;
+
+        padding: 20px;
+        gap: 15px;
+        border-radius: 15px;
+
+        display: none; /* escondido */
+        text-align: left;
+    }
+
+    /* Menu visível quando ativo */
+    .menu.ativo {
+        display: flex;
+    }
+
+    /* Links nunca mudam de estilo */
+    .menu a {
+        font-size: 1.1em;
+    }
+}
+
+/* === BOTÕES do menu (Cadastre-se / Entrar) === */
+.link-acao {
+    cursor: pointer;
+    display: inline-block;            /* vira botão */
+    padding: 8px 16px;                /* tamanho */
+    background: #710d0d;              /* fundo branco para destacar */
+    color: #0d0958;                   /* texto na cor do header */
+    border-radius: 6px;               /* cantos arredondados */
+    font-weight: bold;                /* destaque */
+    text-decoration: none;            /* remove sublinhado */
+    transition: 0.3s ease;            /* animação suave */
+}
+
+/* Hover: mantém o estilo moderno */
+.link-acao:hover {
+    background: #076bde;
+    transform: scale(1.05);
+}
+
+
+
+/* =====================================================
+   SECTION HOME
+===================================================== */
+.section-home {
+    min-height: 100vh;
+    background: linear-gradient(
+        186deg,
+        rgba(8, 14, 166, 1) 6%,
+        rgba(52, 194, 175, 1) 52%,
+        rgba(14, 36, 138, 1) 85%
+    );
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+    padding-top: 6rem;
+    padding-bottom: 4rem;
+    text-align: center;
+}
+
+.section-home h2 {
+    color: #fff;
+    font-size: 2.2em;
+    font-weight: 400;
+    margin-bottom: 3rem;
+}
+
+
+
+/* =====================================================
+   WRAPPER IA + GUIA
+===================================================== */
+.ia-wrapper {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+
+
+/* =====================================================
+   CONTAINER IA
+===================================================== */
+.container-IA {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 650px;
+    height: 500px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(2, 0, 36, 1) 0%,
+        rgba(9, 9, 121, 1) 50%,
+        rgba(0, 212, 255, 1) 100%
+    );
+
+    border-radius: 20px;
+    padding: 20px;
+    gap: 20px;
+
+    box-shadow: 0 0 18px rgba(0, 0, 0, 0.35);
+}
+
+/* Área de exibição da IA */
+.box-display {
+    background: #070748;
+    width: 100%;
+    height: 350px;
+
+    border-radius: 20px;
+    padding: 20px;
+
+    overflow-y: auto;
+    color: #c3f8ff;
+    font-size: 1.1em;
+    line-height: 1.4;
+
+    box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.4);
+}
+
+
+
+/* =====================================================
+   INPUT + BOTÃO
+===================================================== */
+.btn {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn input {
+    width: 65%;
+    height: 40px;
+
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid #0aa8f7;
+
+    background: rgba(10, 168, 247, 0.2);
+    backdrop-filter: blur(6px);
+
+    color: #fff;
+    font-size: 1em;
+    outline: none;
+}
+
+.btn input::placeholder {
+    color: #bde8ff;
+}
+
+.btn button {
+    width: 140px;
+    height: 40px;
+
+    background: #0b148a;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: bold;
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.btn button:hover {
+    background: #0707a0;
+    transform: scale(1.05);
+}
+
+
+
+/* =====================================================
+   GUIA DE PERGUNTAS — COMPLETO
+===================================================== */
+.guia-perguntas {
+    width: 300px;
+
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(8px);
+
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+
+    padding: 20px;
+    color: #fff;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.35);
+}
+
+.guia-perguntas h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #dff7ff;
+}
+
+.guia-perguntas ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.guia-perguntas li {
+    background: rgba(0, 0, 0, 0.25);
+    padding: 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 0.95em;
+}
+
+.guia-perguntas li:hover {
+    background: rgba(0, 212, 255, 0.35);
+    transform: translateX(8px);
+}
+
+
+
+/* =====================================================
+   RESPONSIVIDADE
+===================================================== */
+@media (max-width: 900px) {
+
+    .ia-wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container-IA {
+        width: 90%;
+        height: auto;
+    }
+
+    .box-display {
+        height: 300px;
+    }
+
+    .guia-perguntas {
+        width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .btn {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .btn input,
+    .btn button {
+        width: 100%;
+    }
+
+    .section-home h2 {
+        font-size: 1.6em;
+    }
+}
+
+
+
+/* =====================================================
+   SECTION SOBRE
+===================================================== */
+.section-sobre {
+    min-height: 70vh;
+    background: linear-gradient(
+        186deg,
+        rgba(8, 14, 166, 1) 0%,
+        rgb(2, 11, 28) 50%,
+        rgba(14, 36, 138, 1) 100%
+    );
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 3rem 2rem;
+}
+
+h3 {
+    font-size: 3em;
+    margin-bottom: 4rem;
+    font-weight: 600;
+    color: chartreuse;
+}
+
+.container-sobre {
+    background-color: rgba(9, 7, 118, 0.32);
+    padding: 50px;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+
+    width: 100%;
+    max-width: 900px;
+}
+
+.img-sobre {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.texto-sobre {
+    font-size: 1.5em;
+    font-weight: 300;
+    color: chartreuse;
+    line-height: 1.6;
+}
+
+
+
+/* RESPONSIVIDADE SOBRE */
+@media (max-width: 768px) {
+
+    .container-sobre {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        padding: 30px;
+        text-align: center;
+    }
+
+    .img-sobre {
+        width: 180px;
+        height: 180px;
+    }
+
+    .texto-sobre {
+        font-size: 1.2em;
+    }
+
+    h3 {
+        font-size: 2.4em;
+    }
+}
+
+
+
+/* =====================================================
+   SECTION AJUDA
+===================================================== */
+.section-ajuda {
+    min-height: 70vh;
+    background: linear-gradient(
+        186deg,
+        rgba(8, 14, 166, 1) 0%,
+        rgb(2, 11, 28) 50%,
+        rgba(14, 36, 138, 1) 100%
+    );
+
+    padding: 3rem 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.section-ajuda h3 {
+    font-size: 3em;
+    font-weight: 600;
+    color: rgb(0, 255, 247);
+    margin-bottom: 3rem;
+}
+
+/* Cards em grid (desktop) */
+.container-ajuda {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+
+    width: 100%;
+    max-width: 1000px;
+}
+
+.card-ajuda {
+    cursor: pointer;
+    background: rgba(9, 7, 118, 0.32);
+    padding: 25px;
+    border-radius: 20px;
+
+    color: rgb(195, 255, 0);
+    line-height: 1.6;
+    border: 1px solid rgba(0, 55, 255, 0.25);
+
+    transition: 0.3s ease;
+}
+
+.card-ajuda:hover {
+    transform: translateY(-5px);
+    background: rgba(5, 103, 160, 0.531);
+}
+
+.card-ajuda h4 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+
+
+/* RESPONSIVIDADE DOS CARDS */
+@media (max-width: 950px) {
+    .container-ajuda {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .container-ajuda {
+        grid-template-columns: 1fr;
+    }
+}

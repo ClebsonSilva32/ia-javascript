@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Projeto IA - JAVASCRIPT</title>
+</head>
+<body>
+
+    <!---Início do Header-->
+   <header class="header-container">
+    <h1>Projeto IA</h1>
+
+    <!-- Ícone Hambúrguer -->
+    <div class="hamburger" onclick="toggleMenu()">
+        ☰
+    </div>
+
+    <nav>
+        <ul class="menu">
+            <li><a class="link-menu" href="#">Home</a></li>
+            <li><a class="link-menu" href="#sobre">Sobre</a></li>
+            <li><a class="link-menu" href="#ajuda">Ajuda</a></li>
+
+            <!--Botões Prontos para o Back-End-->
+           <li><a class="link-acao">Cadastre-se</a></li>
+           <li><a class="link-acao">Entrar</a></li>
+
+        </ul>
+    </nav>
+</header>
+<!---Fim do Header-->
+
+<main>
+    <!-- Início section home -->
+<section class="section-home">
+
+    <h2>PROJETO PARA ESTUDO DO JAVASCRIPT</h2>
+
+   <div class="ia-wrapper">
+
+    <!-- GUIA 1 (Esquerda) -->
+    <aside class="guia-perguntas bloco-1">
+        <h3>Front-End</h3>
+        <ul>
+            <li>O que é Front-End?</li>
+            <li>O que faz um Front-End?</li>
+            <li>O que estudar para ser Front-End?</li>
+            <li>Tecnologias do Front-End</li>
+            <li>O que é responsividade?</li>
+            <li>Função do JavaScript no Front-End</li>
+        </ul>
+    </aside>
+
+    <!-- IA -->
+    <div class="container-IA">
+        <div class="box-display"></div>
+
+        <div class="btn">
+            <input type="text" id="pergunta" placeholder="Digite sua pergunta...">
+            <button type="button">Enter</button>
+        </div>
+    </div>
+
+    <!-- GUIA 2 (Direita) -->
+    <aside class="guia-perguntas bloco-2">
+        <h3>Back-End / Geral</h3>
+        <ul>
+            <li>O que é Back-End?</li>
+            <li>O que faz um Back-End?</li>
+            <li>Tecnologias do Back-End</li>
+            <li>O que é uma API?</li>
+            <li>O que é MySQL?</li>
+            <li>O que faz um FullStack?</li>
+            <li>O que estudar para ser FullStack?</li>
+            <li>GitHub serve para quê?</li>
+        </ul>
+    </aside>
+
+</div>
+
+
+</section>
+
+
+
+<section class="section-sobre" id="sobre">
+
+     <h3>Sobre</h3>
+
+<div class="container-sobre">
+   
+    
+<img src="./img/img-sobre.png"  class="img-sobre">
+
+
+<div class="texto-sobre">
+    <p>Olá me chamo Clebson Silva, comecei a desenvolver esse projeto com auxilio de inteligêcia artificial para meus estudos em JAVASCRIPT,<br>
+        ainda sou novo nessa linguagem, estou estudando desenvolvendo projetos.
+    </p>
+</div>
+
+</section>
+
+
+<!-- =================== SECTION AJUDA =================== -->
+<section class="section-ajuda" id="ajuda">
+
+    <h3>PRECISA DE AJUDA?</h3>
+
+    <div class="container-ajuda">
+
+        <article class="card-ajuda">
+            <h4>Como usar a IA?</h4>
+            <p>
+                Digite sua pergunta no campo de texto e clique em <b>Enter</b>.  
+                A IA irá analisar sua dúvida e exibir a resposta automaticamente.
+            </p>
+        </article>
+
+        <article class="card-ajuda">
+            <h4>O que posso perguntar?</h4>
+            <p>
+                Você pode perguntar sobre lógica, JavaScript, HTML, CSS ou dúvidas específicas sobre código. 
+                O sistema é focado em ajudar iniciantes.
+            </p>
+        </article>
+
+        <article class="card-ajuda">
+            <h4>Problemas comuns</h4>
+            <p>
+                • A resposta não apareceu? Verifique sua conexão.<br>
+                • O botão não funciona? Confira o console do navegador.<br>
+                • Perguntas longas? Tente dividir em partes menores.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+</main>
+
+<script>
+function toggleMenu() {
+    const menu = document.querySelector(".menu");
+    menu.classList.toggle("ativo");
+}
+</script>
+
+<script src="js/script.js"></script>
+</body>
+</html>
